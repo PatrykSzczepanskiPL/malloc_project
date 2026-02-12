@@ -1,0 +1,38 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/media/sf_SharedVM/malloc_project/custom_unistd.h
+unistd.h
+-
+stdint.h
+-
+
+/media/sf_SharedVM/malloc_project/heap.h
+string.h
+-
+
+/media/sf_SharedVM/malloc_project/main.c
+stdio.h
+-
+heap.h
+/media/sf_SharedVM/malloc_project/heap.h
+tested_declarations.h
+/media/sf_SharedVM/malloc_project/tested_declarations.h
+rdebug.h
+/media/sf_SharedVM/malloc_project/rdebug.h
+
+/media/sf_SharedVM/malloc_project/rdebug.h
+
+/media/sf_SharedVM/malloc_project/tested_declarations.h
+heap.h
+/media/sf_SharedVM/malloc_project/heap.h
+custom_unistd.h
+/media/sf_SharedVM/malloc_project/custom_unistd.h
+time.h
+-
+
